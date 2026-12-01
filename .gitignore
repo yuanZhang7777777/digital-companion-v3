@@ -10,11 +10,11 @@ __pycache__/
 node_modules/
 dist/
 
-# 本地数据与密钥（绝不提交）
-data/
+# 本地数据与密钥（绝不提交，限定根目录以免误伤源码 models/ 包）
+/data/
 *.db
 *.db-journal
-models/
+/models/
 .env
 .env.*
 !.env.example
